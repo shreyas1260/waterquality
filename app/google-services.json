@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "55685880290",
+    "firebase_url": "https://waterqualityapp-4780d-default-rtdb.firebaseio.com",
+    "project_id": "waterqualityapp-4780d",
+    "storage_bucket": "waterqualityapp-4780d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55685880290:android:44bd7c8bd1d15c4f7181bb",
+        "android_client_info": {
+          "package_name": "com.example.waterquality"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_kSR26wCymdHIMzF7dnXpE-2waINqIjQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
